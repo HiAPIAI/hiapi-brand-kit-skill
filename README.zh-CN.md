@@ -49,7 +49,7 @@ export HIAPI_API_KEY=你的key        # https://www.hiapi.ai/zh/dashboard/api-ke
 | `mockups/` | 带原版 Logo 的真实感样机，`manifest.json` 记录实际花费 |
 | `brand-book.html` | 一页品牌规范网站 |
 
-费用：只有样机是 HiAPI 付费调用，1K 每张 $0.05（[定价](https://www.hiapi.ai/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=hiapi-brand-kit)），先用 `--dry-run` 看预估。
+费用：只有样机是 HiAPI 付费调用，1K 每张 $0.025（截至编写时，[定价](https://www.hiapi.ai/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=hiapi-brand-kit)），先用 `--dry-run` 看预估（按 `/api/pricing` 实时价格计算）。
 
 ## 许可
 

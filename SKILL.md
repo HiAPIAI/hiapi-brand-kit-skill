@@ -16,7 +16,7 @@ Reference: `examples/ember-oat/` (a wood-fired bakery café) — brief, logo SVG
 ## Hard gates
 - **Originality.** Don't copy or closely imitate an existing brand's mark, name or trade dress. Check the name for an
   obvious clash (a quick web search) and tell the user what you found; you are not giving legal trademark advice.
-- **Cost first.** Run the mockup plan with `--dry-run` and tell the user the estimate ($0.05 per 1K image).
+- **Cost first.** Run the mockup plan with `--dry-run` and tell the user the estimate (the dry run reads live prices from `/api/pricing`; $0.025 per 1K image at the time of writing).
 - **No publishing.** Hand over files; the user decides.
 
 ## Workflow

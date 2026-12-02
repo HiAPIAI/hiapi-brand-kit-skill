@@ -51,7 +51,7 @@ Then ask your agent:
 | `mockups/` | photorealistic mockups with the exact logo, plus `manifest.json` with the real cost |
 | `brand-book.html` | the one-page guidelines site |
 
-Cost: only the mockups are paid HiAPI calls, $0.05 each at 1K ([pricing](https://www.hiapi.ai/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=hiapi-brand-kit)). `--dry-run` shows the estimate first.
+Cost: only the mockups are paid HiAPI calls, $0.025 each at 1K at the time of writing ([pricing](https://www.hiapi.ai/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=hiapi-brand-kit)). `--dry-run` shows the estimate first, using the live price table at `/api/pricing`.
 
 ## License
 

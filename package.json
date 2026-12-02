@@ -1,6 +1,6 @@
 {
   "name": "hiapi-brand-kit-skill",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "One business idea → SVG logo system, colours, type, voice, photorealistic mockups with the exact logo through HiAPI, and a brand book",
   "type": "module",
   "private": true,
